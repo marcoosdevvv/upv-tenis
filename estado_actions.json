@@ -7,13 +7,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "09:00-10:00 TENIS 1|Martes|14ME1": {
-   "franja": "09:00-10:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "14ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
   "09:00-10:00 TENIS 1|Miércoles|1ME2": {
    "franja": "09:00-10:00 TENIS 1",
    "dia": "Miércoles",
@@ -42,13 +35,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "10:00-11:00 TENIS 1|Martes|15ME2": {
-   "franja": "10:00-11:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "15ME2",
-   "estado": "Completo",
-   "libres": 0
-  },
   "10:00-11:00 TENIS 1|Miércoles|2ME1": {
    "franja": "10:00-11:00 TENIS 1",
    "dia": "Miércoles",
@@ -67,13 +53,6 @@
    "franja": "11:00-12:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "3ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "11:00-12:00 TENIS 1|Martes|16INI": {
-   "franja": "11:00-12:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "16INI",
    "estado": "Completo",
    "libres": 0
   },
@@ -105,13 +84,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "12:00-13:00 TENIS 1|Martes|17ME1": {
-   "franja": "12:00-13:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "17ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
   "12:00-13:00 TENIS 1|Miércoles|4MED2": {
    "franja": "12:00-13:00 TENIS 1",
    "dia": "Miércoles",
@@ -130,13 +102,6 @@
    "franja": "13:00-14:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "5INI",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "13:00-14:00 TENIS 1|Martes|18ME2": {
-   "franja": "13:00-14:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "18ME2",
    "estado": "Completo",
    "libres": 0
   },
@@ -168,13 +133,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "14:00-15:00 TENIS 1|Martes|19ME1": {
-   "franja": "14:00-15:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "19ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
   "14:00-15:00 TENIS 1|Miércoles|6PER": {
    "franja": "14:00-15:00 TENIS 1",
    "dia": "Miércoles",
@@ -193,13 +151,6 @@
    "franja": "15:00-16:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "7ME2",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "15:00-16:00 TENIS 1|Martes|20PERF": {
-   "franja": "15:00-16:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "20PERF",
    "estado": "Completo",
    "libres": 0
   },
@@ -231,13 +182,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "16:00-17:00 TENIS 1|Martes|21ME1": {
-   "franja": "16:00-17:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "21ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
   "16:00-17:00 TENIS 1|Miércoles|8ME2": {
    "franja": "16:00-17:00 TENIS 1",
    "dia": "Miércoles",
@@ -256,13 +200,6 @@
    "franja": "17:00-18:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "9ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "17:00-18:00 TENIS 1|Martes|22ME2": {
-   "franja": "17:00-18:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "22ME2",
    "estado": "Completo",
    "libres": 0
   },
@@ -287,13 +224,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "18:00-19:00 TENIS 1|Martes|23ME1": {
-   "franja": "18:00-19:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "23ME1",
-   "estado": "Completo",
-   "libres": 0
-  },
   "18:00-19:00 TENIS 1|Miércoles|10INI": {
    "franja": "18:00-19:00 TENIS 1",
    "dia": "Miércoles",
@@ -312,13 +242,6 @@
    "franja": "19:00-20:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "11PER",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "19:00-20:00 TENIS 1|Martes|24ME2": {
-   "franja": "19:00-20:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "24ME2",
    "estado": "Completo",
    "libres": 0
   },
@@ -343,13 +266,6 @@
    "estado": "Completo",
    "libres": 0
   },
-  "20:00-21:00 TENIS 1|Martes|25PERF": {
-   "franja": "20:00-21:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "25PERF",
-   "estado": "Completo",
-   "libres": 0
-  },
   "20:00-21:00 TENIS 1|Miércoles|12ME2": {
    "franja": "20:00-21:00 TENIS 1",
    "dia": "Miércoles",
@@ -368,13 +284,6 @@
    "franja": "21:00-22:00 TENIS 1",
    "dia": "Lunes",
    "grupo": "13PER",
-   "estado": "Completo",
-   "libres": 0
-  },
-  "21:00-22:00 TENIS 1|Martes|26ME1": {
-   "franja": "21:00-22:00 TENIS 1",
-   "dia": "Martes",
-   "grupo": "26ME1",
    "estado": "Completo",
    "libres": 0
   },
