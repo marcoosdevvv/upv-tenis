@@ -13,13 +13,6 @@
    "grupo": "ACO002",
    "estado": "Acceso libre Solo Socios",
    "libres": 1
-  },
-  "13:30-14:30 Sala Aerobic|Viernes|ACO003": {
-   "franja": "13:30-14:30 Sala Aerobic",
-   "dia": "Viernes",
-   "grupo": "ACO003",
-   "estado": "Acceso libre Solo Socios",
-   "libres": 1
   }
  }
 }
